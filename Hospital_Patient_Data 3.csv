@@ -1,0 +1,9 @@
+Patient_ID,Patient_Name,Age,Gender,Disease,Treatment_Cost,Days_Admitted
+101,Asha,25,Female,Fever,1500,2
+102,Ravi,40,Male,Diabetes,8000,5
+103,Priya,32,Female,Cold,1200,1
+104,Kiran,50,Male,Heart,15000,7
+105,Anil,29,Male,Fever,1800,2
+106,Sneha,45,Female,Diabetes,9000,6
+107,Ramesh,60,Male,Heart,17000,8
+108,Pooja,38,Female,Cold,1400,1
